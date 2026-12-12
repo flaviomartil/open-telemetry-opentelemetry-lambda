@@ -1,0 +1,45 @@
+# Release Drafter configuration.
+#
+# Currently this file only defines the `autolabeler` rules that apply the
+# component labels (layer-*) and the `release` label. The `categories` and
+# `template` sections used to generate release notes for the PR-based
+# release workflow are added by #2851; splitting the label changes into
+# this separate PR was requested in review of #2851 so they can be
+# reviewed (and landed) independently.
+
+autolabeler:
+  - labels:
+      - layer-collector
+    files:
+      - collector/**
+
+  - labels:
+      - layer-python
+    files:
+      - python/src/otel/**
+
+  - labels:
+      - layer-nodejs
+    files:
+      - nodejs/packages/layer/**
+
+  - labels:
+      - layer-javaagent
+    files:
+      - java/layer-javaagent/**
+
+  - labels:
+      - layer-javawrapper
+    files:
+      - java/layer-wrapper/**
+
+  - labels:
+      - layer-ruby
+    files:
+      - ruby/src/otel/**
+
+  - labels:
+      - release
+    files:
+      - .github/release-tracker.yaml
+      - .github/scripts/**

@@ -5,23 +5,23 @@ changelog:
 
     - title: Collector
       labels:
-        - go
+        - layer-collector
 
     - title: Python
       labels:
-        - python
+        - layer-python
 
     - title: Javascript
       labels:
-        - javascript
+        - layer-nodejs
 
     - title: Java
       labels:
-        - java
+        - layer-javaagent
 
     - title: Ruby
       labels:
-        - ruby
+        - layer-ruby
 
     - title: Other Dependencies
       labels:
